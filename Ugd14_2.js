@@ -85,7 +85,6 @@ class AdminDashboard {
   }
 }
 
-// Program Utama
 const tracker = new OrderTracker();
 const orderFactory = new OrderFactory();
 

@@ -77,7 +77,6 @@ class OrderManager {
   }
 }
 
-// Program Utama
 const factory = new DrinkFactory();
 const m1 = new OrderManager();
 const m2 = new OrderManager();
